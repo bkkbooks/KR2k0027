@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2k0027/krp/v1/juan/16
+seq: 16
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 右金陵新志首圖考終論辨共一拾五卷本路提調司吏江子澄本路儒學教授王元孫學正方自謙學録陳觀訓𨗳丁復婁章林燾胡皓朱遂吳溢督刋司書掌版鄭懋知書陳祥曹志仁編寫生員劉溟吕益徐震翟庸鄭瑛趙天祿李䕫趙天壽
+  hash: sha256:b0e2dab04097833ad1b739fdee520313e41ba4b13317fcb2dd31620525243e32
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2k0027_WYG_016-1a, image: WYG0492/WYG0492-0433a.png}
+metadata:
+  title: 至大金陵新志
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:39:51.144404'
+  juan_title: 跋
+  source:
+    repository: kanripo
+    path: KR2k0027/KR2k0027_016.txt
+hash: sha256:8643daca5fcb4e073ca381fe8a59f6b0677a98d0f543f37b5e879d0247f66a15
