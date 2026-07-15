@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 右金陵新志首圖考終論辯共壹拾五卷本路提調司吏江子澄本路儒學教授王元孫學正方自謙學録陳觀訓𨗳丁復婁章林燾胡暠朱遂吳溢督刋司書掌版鄭懋知書陳祥曹志仁編寫生員劉溟吕益徐震翟庸鄭瑛趙天祿李䕫趙天壽
-  hash: sha256:5129d5a6f62c881139ffe3fd6c2749bb9247e2e291fad5052b17439943fd26b3
+  text: 右金陵新志首圖考終論辨共一拾五卷本路提調司吏江子澄本路儒學教授王元孫學正方自謙學録陳觀訓𨗳丁復婁章林燾胡皓朱遂吳溢督刋司書掌版鄭懋知書陳祥曹志仁編寫生員劉溟吕益徐震翟庸鄭瑛趙天祿李夔趙天壽
+  hash: sha256:b81cb5f3cb17ef3b889f8d185df598fe8cdc15d174d95f26659aac00933757da
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2k0027_WYG_016-1a, image: WYG0492/WYG0492-0433a.png}
 metadata:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2k0027/KR2k0027_016.txt
-hash: sha256:ed1169053dd96ac393a6bebea7e3b3b226930244ec71aa54243465fe8ac39728
+hash: sha256:fc6d0e1467d2cc22542abfbea89140dd4c44af4c7da02e07b31f649844414978
